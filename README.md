@@ -4,7 +4,7 @@ A modern, colorful implementation of the classic Snake game with smooth animatio
 
 ## 🎮 Play Now
 
-[Play the game here](https://yourusername.github.io/snake-game/) *(Update this link after publishing)*
+[Play the game here](https://lithuanianhackermaster-sys.github.io/Google-Snake-Clone/)
 
 ## ✨ Features
 
@@ -61,3 +61,4 @@ Contributions, issues, and feature requests are welcome!
 ---
 
 Made with ❤️ and JavaScript
+
